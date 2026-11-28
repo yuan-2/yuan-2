@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Yuan Yuan
+# 👋 Hi, I'm Yuanyuan
 
 I'm a **Junior Product Manager at QCP**, interested in building useful digital products that sit at the intersection of customer needs, technology, and business value.
 
